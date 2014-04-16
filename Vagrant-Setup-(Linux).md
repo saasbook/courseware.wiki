@@ -112,7 +112,7 @@ Let’s start to use our new virtual machine, first we need to connect through s
     Last login: Fri Sep 14 06:22:31 2012 from 10.0.2.2
     vagrant@precise32:~$
     Running the Virtual Machine Configuration Script Shell
-    We need to configure virtual machine to make it ready for course work; this will be through running the configuration     script inside the newly created virtual machine, it will just ask you about your account’s password to be used during     configuration and just wait to finish, it will take some time to finish.
+    We need to configure virtual machine to make it ready for course work; this will be through running the configuration script inside the newly created virtual machine, it will just ask you about your account’s password to be used during configuration and just wait to finish, it will take some time to finish.
     vagrant@precise32:~$ /vagrant/configure-image-0.10.3.sh
     Enter password to be used for sudo commands:vagrant
 
