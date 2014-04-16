@@ -25,14 +25,18 @@ This will require you to enter your password, enter it and confirm to download.
     Do you want to continue [Y/n]? Y
 
 
-Create Vagrant Machine Folders
+# Create Vagrant Machine Folders
+
 Folders could be created based on your choice; in our case, we will create the following folder in the home folder:
+
 Vagrant -> Projects -> VM_169.x
-administrator@host01:~$ mkdir Vagrant
-administrator@host01:~$ mkdir Vagrant/Projects
-administrator@host01:~$ mkdir Vagrant/Projects/VM_169.x
-administrator@host01:~$ cd ~/Vagrant/Projects/VM_169.x
-administrator@host01:~/Vagrant/Projects/VM_169.x$
+
+    administrator@host01:~$ mkdir Vagrant
+    administrator@host01:~$ mkdir Vagrant/Projects
+    administrator@host01:~$ mkdir Vagrant/Projects/VM_169.x
+    administrator@host01:~$ cd ~/Vagrant/Projects/VM_169.x
+    administrator@host01:~/Vagrant/Projects/VM_169.x$
+
 Installing Precise32 Box
 Vagrant provides many ready-made boxes, in our case; we will use the ready-made box called precise32, we need to download and install precise32 box in our vagrant installation.
 administrator@host01:~/Vagrant/Projects/VM_169.x$ vagrant box add precise32 http://files.vagrantup.com/precise32.box --provider virtualbox
