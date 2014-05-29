@@ -39,11 +39,13 @@ Vagrant -> Projects -> VM_169.x
 
 # Installing Precise32 Box
 
+
 Vagrant provides many ready-made boxes, in our case; we will use the ready-made box called precise32, we need to download and install precise32 box in our vagrant installation.
-    administrator@host01:~/Vagrant/Projects/VM_169.x$ vagrant box add precise32 http://files.vagrantup.com/precise32.box --provider virtualbox
+
+    administrator@host01:~$ vagrant box add precise32 http://files.vagrantup.com/precise32.box --provider virtualbox
     Downloading or copying the box...
     Extracting box...te: 5410k/s, Estimated time remaining: --:--:--)
-    Successfully added box 'precise32' with provider 'virtualbox'!
+    Successfully added box 'precise32' with provider 'virtualbox'
 
 To validate our installation, we should to check the list of installed boxes.
 
