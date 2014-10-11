@@ -124,7 +124,7 @@ Vagrantfile<br />
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/VM_169.x$ <b>wget</b><b>https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh</b><br />
+administrator@host01:~/Vagrant/Projects/VM_169.x$ <b>wget</b> <b>https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh</b><br />
 </td>
 </tr>
 </table>
