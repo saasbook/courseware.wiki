@@ -9,7 +9,9 @@ The free account is sufficient for doing course homeworks and developing small p
 0. Select Custom Workspace (do not select "Rails" or "Ruby on Rails tutorial" or anything like that), choose a name you like, and click Create.
 
 0. When your workspace appears, in the command shell window (lower pane of screen), run the following command (copy and paste to avoid typos):
-`curl -fsSL c9setup.saasbook.info | bash --login`
+```
+curl -fsSL c9setup.saasbook.info | bash --login
+```
 The command will take about 5 minutes to install all the necessary software on your C9 image. From now on, use this same image for all assignments (don't create a new workspace per assignment). See below for a typical workflow.
 
 0. [Setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.
@@ -19,10 +21,14 @@ The command will take about 5 minutes to install all the necessary software on y
 0. To start working on an assignment, for example the Ruby Intro assignment, begin by forking the repo on GitHub.  Each assignment's instructions include a link to the repo.  For example, Ruby Intro is `http://github.com/saasbook/hw-ruby-intro`.  The fork will therefore be `http://github.com/`yourusername`/hw-ruby-intro`
 
 0. Once forked, clone **your** copy of the repo from the C9 command line, in your home directory:
-`git clone git@github.com:`yourusername`/hw-ruby-intro.git`
+```
+git clone git@github.com:`yourusername`/hw-ruby-intro.git
+```
 The files will be in the directory `hw-ruby-intro`.
 
 0. To run a Rails app, from within the app's root directory on C9 give this command:
-`rails server -b $IP -p $PORT`
+```
+rails server -b $IP -p $PORT
+```
 You can find more detailed documentation about this [here](https://docs.c9.io/v1.0/docs/running-a-rails-app). A small window will pop up indicating "Your code is running at https://appname-yourusername.c9.io". If you point your Web browser at that URL, you can interact with your app.
 We encourage students to use Cloud9 for remote pair programming: http://www.agileventures.org/remote-pair-programming/c9-howto
