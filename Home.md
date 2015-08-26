@@ -6,6 +6,8 @@ Our **recommended setup** is to [use Cloud9](saasbook/courseware/wiki/Setting-up
 
 We have a set of homework assignments that use our [cloud-based autograder](/saasbook/rag).  If you are using a [SPOC](http://www.saasbook.info/spoc), these are the assignments already included in your SPOC and to which the autograders are connected.
 
+As of August 2015, these have been updated to work with Ruby ~>2.2, Rails ~>4.2, and RSpec ~>3.3.
+
 Each homework has its own Wiki page with more detailed instructions and tips from other instructors.  Here's a quick summary of the assignments, presented in the order in which we usually use them at Berkeley:
 
 0. [Ruby Intro](/saasbook/hw-ruby-intro): gentle intro to Ruby idioms, including running instructor-provided unit tests to check your answers. [More](/saasbook/courseware/wiki/HW:-Ruby-Intro)
