@@ -37,7 +37,7 @@ VirtualBox uses [network address translation (NAT)](http://en.wikipedia.org/wiki
 
 Useful commands while working with the VM (The VM's root (administrator) password is saasbook - you will need to supply it when doing certain administration tasks, such as any command line that begins with sudo.)
 
-`sudo /etc/init.d networking restart` - Restart VM networking when host computer is suspended and then resumed on a different network
-`sudo /sbin/reboot` - Reboot VM gracefully 
-`sudo /sbin/reboot -q` - Reboot VM forcibly (if gracefully doesn't work) 
-`sudo /sbin/shutdown` - Shut down VM gracefully (add `-q` for forcefully, if gracefully doesn't work) 
+* `sudo /etc/init.d networking restart` - Restart VM networking when host computer is suspended and then resumed on a different network
+* `sudo /sbin/reboot` - Reboot VM gracefully 
+* `sudo /sbin/reboot -q` - Reboot VM forcibly (if gracefully doesn't work) 
+* `sudo /sbin/shutdown` - Shut down VM gracefully (add `-q` for forcefully, if gracefully doesn't work) 
