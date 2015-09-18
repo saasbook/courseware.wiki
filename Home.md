@@ -1,6 +1,6 @@
 # Looking for instructions on setting up the course environment?
 
-Our **recommended setup** is to [use Cloud9](saasbook/courseware/wiki/Setting-up-Cloud9), or if that's not practical, to start from a clean Ubuntu image such as you might get from Amazon EC2.  **Cloud9 and "clean Ubuntu" setups have been field-tested with these materials.** The other setup approaches contributed by other users may or may not work for you.  Each setup approach has its own wiki page with instructions.
+Our **recommended setup** is to [use Cloud9](/saasbook/courseware/wiki/Setting-up-Cloud9), or if that's not practical, to start from a clean Ubuntu image such as you might get from Amazon EC2.  **Cloud9 and "clean Ubuntu" setups have been field-tested with these materials.** The other setup approaches contributed by other users may or may not work for you.  Each setup approach has its own wiki page with instructions.
 
 # Looking for information on the homeworks?
 
