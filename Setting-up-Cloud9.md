@@ -14,7 +14,7 @@ curl -fsSL c9setup.saasbook.info | bash --login
 ```
 The command will take about 5 minutes to install all the necessary software on your C9 image. From now on, use this same image for all assignments (don't create a new workspace per assignment). See below for a typical workflow.
 
-0. [Setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.
+Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.
 
 # Typical Workflow
 
