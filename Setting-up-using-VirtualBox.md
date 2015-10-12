@@ -4,7 +4,7 @@ This option is not as easy or quick to setup as Cloud9, but allows you to work w
 
 0. Install the free [VirtualBox hypervisor](http://virtualbox.org) (runs on Intel-based Windows and Mac computers)
 
-0. Download the appropriate VM image (zipped .vdi file) from the table below. The images are large and may take a long time to download. If you encounter problems unzipping the VM on older operating systems, [7zip](http://www.7-zip.org/download.html) is a free unzip program. 
+0. Download the appropriate VM image (zipped .vdi file) from the table at the bottom of [this](http://www.saasbook.info/bookware-vm-instructions) page. The images are large and may take a long time to download. If you encounter problems unzipping the VM on older operating systems, [7zip](http://www.7-zip.org/download.html) is a free unzip program. 
 
 0. Run VirtualBox and click the New button to create a new VM. When the VM Wizard appears, select the following options: 
     * operating system: Linux 
