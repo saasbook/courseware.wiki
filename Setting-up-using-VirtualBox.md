@@ -21,6 +21,14 @@ This option is not as easy or quick to setup as Cloud9, but allows you to work w
     * On the popup window click Run button, after that give the password (saasbook) and click on the Authenticate button. 
     * In VirtualBox, choose Devices > Shared Clipboard > Bidirectional - This will allow you to do copy and paste between your host computer and the virtual machine. However, if you’re copying from or pasting to a terminal window within the VM then you should use Ctrl+Shift-C, Ctrl+Shift-V instead of the more usual Ctrl-C and Ctrl-V 
 
+**CS169.1x students (October 2015) Note:**      
+The VM image is built using Rails 3.2.16, Ruby 1.9.3. To update, run the following scripts:
+
+`curl -sSL https://get.rvm.io | bash -s stable`      
+`curl -fsSL c9setup.saasbook.info | bash --login`
+
+you might need to manually install some gems to resolve errors.
+
 # Typical Workflow
 
 When you're done with a work session in the VM, select Close from the VirtualBox Machine menu. You have three choices of what to do with your VM state. 
