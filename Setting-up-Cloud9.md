@@ -22,7 +22,7 @@ Finally, [setup a public ssh keypair](https://help.github.com/articles/generatin
 
 0. Once forked, clone **your** copy of the repo from the C9 command line, in your home directory:
 ```
-git clone git@github.com:`yourusername`/hw-ruby-intro.git
+git clone git@github.com:yourusername/hw-ruby-intro.git
 ```
 The files will be in the directory `hw-ruby-intro`.
 
