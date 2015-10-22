@@ -4,7 +4,7 @@ This option is not as easy or quick to setup as Cloud9, but allows you to work w
 
 0. Install the free [VirtualBox hypervisor](http://virtualbox.org) (runs on Intel-based Windows and Mac computers)
 
-0. Download the appropriate VM image (zipped .vdi file) from the table at the bottom of [this](http://www.saasbook.info/bookware-vm-instructions) page. The images are large and may take a long time to download. If you encounter problems unzipping the VM on older operating systems, [7zip](http://www.7-zip.org/download.html) is a free unzip program. 
+0. Download the VM image (zipped .vdi file) [saasbook-0.10.3.1.zip](http://dekr0bcnl4w2b.cloudfront.net/saasbook-0.10.3.1.zip). The image is large and may take a long time to download. If you encounter problems unzipping the VM on older operating systems, [7zip](http://www.7-zip.org/download.html) is a free unzip program. 
 
 0. Run VirtualBox and click the New button to create a new VM. When the VM Wizard appears, select the following options: 
     * operating system: Linux 
@@ -22,7 +22,7 @@ This option is not as easy or quick to setup as Cloud9, but allows you to work w
     * In VirtualBox, choose Devices > Shared Clipboard > Bidirectional - This will allow you to do copy and paste between your host computer and the virtual machine. However, if you’re copying from or pasting to a terminal window within the VM then you should use Ctrl+Shift-C, Ctrl+Shift-V instead of the more usual Ctrl-C and Ctrl-V 
 
 **CS169.1x students (October 2015) Note:**      
-The VM image is built using Rails 3.2.16, Ruby 1.9.3. To update, run the following scripts:
+The VM image is built using Rails 3.2.16, Ruby 1.9.3. To update, run the following scripts as root on the image:
 
 `curl -sSL https://get.rvm.io | bash -s stable`      
 `curl -fsSL c9setup.saasbook.info | bash --login`
