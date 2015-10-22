@@ -6,7 +6,13 @@ The free account is sufficient for doing course homeworks and developing small p
 
 0. Create and login to a free account on Cloud9 and select "Create New Workspace". (Pro tip: if you don't already have a free account on [GitHub](http://github.com), create that first, since you'll need one anyway, and you can then use your existing GitHub account credentials to login to Cloud9.)
 
-0. Select Custom Workspace (do not select "Rails" or "Ruby on Rails tutorial" or anything like that), choose a name you like, and click Create.
+0. Click "Create New Workspace" and use the following options for your new workspace:
+    * Workspace name and Description - anything you like
+    * Hosted Workspace (not Remote SSH workspace)
+    * Private or Public: your choice
+    * Clone from Git or Mercurial: leave blank
+    * Choose a template: select Custom Workspace (do not select "Rails" or "Ruby on Rails tutorial" or anything like that)
+    * Then click Create.
 
 0. When your workspace appears, in the command shell window (lower pane of screen), run the following command (copy and paste to avoid typos):
 ```
