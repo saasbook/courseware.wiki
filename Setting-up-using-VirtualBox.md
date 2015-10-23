@@ -25,7 +25,7 @@ This option is not as easy or quick to setup as Cloud9, but allows you to work w
 The VM image is built using Rails 3.2.16, Ruby 1.9.3. To update, run the following scripts as root on the image:
 
 `curl -sSL https://get.rvm.io | bash -s stable`      
-`curl -fsSL c9setup.saasbook.info | bash --login`
+`curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2`
 
 you might need to manually install some gems to resolve errors.
 
