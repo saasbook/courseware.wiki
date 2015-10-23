@@ -1,7 +1,11 @@
-If you have a computer on which you can install Ubuntu Linux version 14.04, whether your own or in Amazon's cloud (see below), switch to the superuser (root) account, and run the following commands to install [RVM (Ruby Version Manager)](https://rvm.io/) and run our setup script:
+If you have a computer on which you can install Ubuntu Linux version 14.04, whether your own or in Amazon's cloud (see below), switch to the superuser (root) account, and run the following command to install [RVM (Ruby Version Manager)](https://rvm.io/):
 
 ```
 curl -sSL https://get.rvm.io | bash -s stable --ruby=2.2.2
+```
+
+Then switch back to your regular user account and run this command to install the ESaaS courseware:
+```
 curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2
 ```
 
