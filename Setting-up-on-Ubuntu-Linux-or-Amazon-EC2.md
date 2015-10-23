@@ -2,7 +2,7 @@ If you have a computer on which you can install Ubuntu Linux version 14.04, whet
 
 ```
 curl -sSL https://get.rvm.io | bash -s stable --ruby=2.2.2
-curl -fsSL c9setup.saasbook.info | bash --login
+curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2
 ```
 
 Or if you want to see what it does before running it, you can replace the second line above with this two-step process, inspecting the file after step 1:
