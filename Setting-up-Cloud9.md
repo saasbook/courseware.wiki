@@ -4,9 +4,9 @@ The free account is sufficient for doing course homeworks and developing small p
 
 # Cloud9 Initial Setup
 
-0. Create and login to a free account on Cloud9 and select "Create New Workspace". (Pro tip: if you don't already have a free account on [GitHub](http://github.com), create that first, since you'll need one anyway, and you can then use your existing GitHub account credentials to login to Cloud9.)
+0. Create and login to a free account on Cloud9 and select "Create a New Workspace". (Pro tip: if you don't already have a free account on [GitHub](http://github.com), create that first, since you'll need one anyway, and you can then use your existing GitHub account credentials to login to Cloud9.)
 
-0. Click "Create New Workspace" and use the following options for your new workspace:
+0. Click "Create a new workspace" and use the following options for your new workspace:
     * Workspace name and Description - anything you like
     * Hosted Workspace (not Remote SSH workspace)
     * Private or Public: your choice
