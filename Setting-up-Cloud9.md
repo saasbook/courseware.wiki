@@ -22,6 +22,12 @@ The command will take about 5 minutes to install all the necessary software on y
 
 Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.
 
+**Note:** if the "clip" command to copy the SSH key to your clipboard in Step 4 of the above instructions fails for you, then do this:
+```
+cat ~/.ssh/id_rsa.pub
+```
+This displays the contents of the file on the terminal.  You can then select and copy the entire content starting from "ssh-rsa" including the key up to "your_email@example.com".
+
 # Typical Workflow
 
 * To start working on an assignment, for example the Ruby Intro assignment, begin by forking the repo on GitHub.  Each assignment's instructions include a link to the repo.  For example, Ruby Intro is `http://github.com/saasbook/hw-ruby-intro`.  The fork will therefore be `http://github.com/`yourusername`/hw-ruby-intro`
