@@ -18,11 +18,11 @@ The free account is sufficient for doing course homeworks and developing small p
 ```
 curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2 --default
 ```
-The command will take about 5 minutes to install all the necessary software on your C9 image. From now on, use this same image for all assignments (don't create a new workspace per assignment). See below for a typical workflow.
+The command will take about 5 minutes to install all the necessary software on your C9 image. 
 
-Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.
+0. From now on, **use this same image for all assignments** (don't create a new workspace per assignment). See below for a typical workflow.
 
-**Note:** if the "clip" command to copy the SSH key to your clipboard in Step 4 of the above instructions fails for you, then do this:
+0. Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.  **Note:** if the "clip" command to copy the SSH key to your clipboard in Step 4 of the GitHub instructions fails for you, then do this:
 ```
 cat ~/.ssh/id_rsa.pub
 ```
