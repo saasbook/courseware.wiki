@@ -16,7 +16,7 @@ The free account is sufficient for doing course homeworks and developing small p
 
 0. When your workspace appears, in the command shell window (lower pane of screen), run the following command (copy and paste to avoid typos):
 ```
-curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2
+curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2 --default
 ```
 The command will take about 5 minutes to install all the necessary software on your C9 image. From now on, use this same image for all assignments (don't create a new workspace per assignment). See below for a typical workflow.
 
