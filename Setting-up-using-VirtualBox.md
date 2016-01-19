@@ -32,6 +32,13 @@ The VM image is built using Rails 3.2.16, Ruby 1.9.3. To update, run the followi
 
 you might need to manually install some gems to resolve errors.
 
+For example, if you get errors involving an inability to install debugger (1.6.6) you could carry out the following from inside the rails-intro directory. Note, gem update takes a long time. This error is discussed here http://stackoverflow.com/questions/23729416/an-error-occurred-while-installing-debugger-1-6-6
+
+rm Gemfile.lock
+gem install debugger-ruby_core_source
+gem update    
+bundle install
+
 # Typical Workflow
 
 When you're done with a work session in the VM, select Close from the VirtualBox Machine menu. You have three choices of what to do with your VM state. 
