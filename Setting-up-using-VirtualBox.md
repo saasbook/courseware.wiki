@@ -34,13 +34,10 @@ you might need to manually install some gems to resolve errors.
 
 For example, if you get errors involving an inability to install debugger (1.6.6) you could carry out the following from inside the rails-intro directory. Note, gem update takes a long time. This error is discussed here http://stackoverflow.com/questions/23729416/an-error-occurred-while-installing-debugger-1-6-6
 
-rm Gemfile.lock
-
-gem install debugger-ruby_core_source
-
-gem update    
-
-bundle install
+`rm Gemfile.lock`
+`gem install debugger-ruby_core_source`
+`gem update`  
+`bundle install`
 
 # Typical Workflow
 
