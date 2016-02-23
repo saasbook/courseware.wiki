@@ -1,0 +1,1 @@
+39 Temple is off Broadstreet, Winter Hill. 15 mins away from a new shopping hub Assembly Square, 20 mins from Harvard Square. 
