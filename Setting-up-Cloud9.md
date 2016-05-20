@@ -14,12 +14,6 @@ The free account is sufficient for doing course homeworks and developing small p
     * Choose a template: select Custom Workspace (do not select "Rails" or "Ruby on Rails tutorial" or anything like that)
     * Then click Create.
 
-0. When your workspace appears, in the command shell window (lower pane of screen), run the following command (copy and paste to avoid typos):
-```
-curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.2.2 --default
-```
-The command will take about 5 minutes to install all the necessary software on your C9 image. 
-
 0. From now on, **use this same image for all assignments** (don't create a new workspace per assignment). See below for a typical workflow.
 
 0. Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.  **Note:** if the "clip" command to copy the SSH key to your clipboard in Step 4 of the GitHub instructions fails for you, then do this:
