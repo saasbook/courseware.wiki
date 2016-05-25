@@ -17,9 +17,9 @@ The free account is sufficient for doing course homeworks and developing small p
 0. From now on, **use this same image for all assignments** (don't create a new workspace per assignment). See below for a typical workflow.
 
 0. Finally, [setup a public ssh keypair](https://help.github.com/articles/generating-ssh-keys/) in your Cloud9 instance and add those keys to GitHub.  **Note:** if the "clip" command to copy the SSH key to your clipboard in Step 4 of the GitHub instructions fails for you, then do this:
-```
-cat ~/.ssh/id_rsa.pub
-```
-This displays the contents of the file on the terminal.  You can then select and copy the entire content starting from "ssh-rsa" including the key up to "your_email@example.com".
+   ```
+   cat ~/.ssh/id_rsa.pub
+   ```
+   This displays the contents of the file on the terminal.  You can then select and copy the entire content starting from "ssh-rsa" including the key up to "your_email@example.com".
 
 Now you're all set up with Cloud9 you can leave your workspace alone until you need to work on an assignment. 
