@@ -22,3 +22,4 @@ cat ~/.ssh/id_rsa.pub
 ```
 This displays the contents of the file on the terminal.  You can then select and copy the entire content starting from "ssh-rsa" including the key up to "your_email@example.com".
 
+Now you're all set up with Cloud9 you can leave your workspace alone until you need to work on an assignment. 
