@@ -1,6 +1,6 @@
 [Cloud9](http://c9.io) is the recommended and fastest way to get started: entirely browser-based, so works on any computer, even inexpensive Chromebooks. We have tested this on connections as slow as 256 Kbps (2G cellular data). 
 
-The free account is sufficient for doing course homeworks and developing small projects, but you will still need to deploy to Heroku.
+The free account is sufficient for doing course homeworks and developing small projects, but you will still need to deploy to [Heroku](https://www.heroku.com/).
 
 # Cloud9 Initial Setup
 
