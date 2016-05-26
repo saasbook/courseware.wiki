@@ -95,3 +95,67 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
     * [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
     * [Git Immersion](http://gitimmersion.com/)
     * [Good Resources for Learning Git and GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
+
+# Step 2
+
+## Cloud9 + Ruby on Rails
+
+0. Install the `rails` gem
+
+    ```
+    $ gem install rails
+    ```
+
+## Test Cloud9 + Ruby on Rails
+
+0. Fork the [saasbook/hello-rails](https://github.com/saasbook/hello-rails) repository.
+   * Navigate to the [saasbook/hello-rails](https://github.com/saasbook/hello-rails) repository.
+   * At the top right corner, click **Fork**.
+
+0. Once forked, clone **your** copy of the repo from the Cloud9 command line, in your workspace:
+
+    ```
+    $ git clone git@github.com:yourusername/hello-rails.git
+    ```
+
+    You'll then find the files in the directory `hello-rails`.
+
+0. To run the `hello-rails` app
+
+    ```
+    $ cd hello-rails
+    $ bundle install
+    $ rails server -b $IP -p $PORT
+    ```
+
+0. Navigate to `https://<workspacename>-<username>.c9users.io/` to check if it works.
+
+0. To shutdown the rails server, press Ctrl-C at the Cloud9 terminal.
+
+0. Next change the `app/views/welcome/index.html.erb` so that it now reads `Hello, Rails!` instead of `It works!`.
+
+0. Check if the change is made correctly on your local Cloud9 workspace by firing up the rails server
+
+    ```
+    $ rails server -b $IP -p $PORT
+    ```
+    and then visiting the page `https://<workspacename>-<username>.c9users.io/`.
+
+0. If everything works, commit your changes locally.
+
+    ```
+    $ git add app/views/welcome/index.html.erb
+    $ git commit -m 'Update welcome message'
+    ```
+
+0. If you wish to push your changes to your GitHub repository,
+
+    ```
+    $ git push
+    ```
+
+0. To learn more about Rails
+    * [Learn Ruby on Rails](https://www.codecademy.com/learn/learn-rails)
+    * [Rails for Zombies](http://railsforzombies.org/)
+    * [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
+    * [Ruby on Rails Tutorial](https://www.railstutorial.org/book)
