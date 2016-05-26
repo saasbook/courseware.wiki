@@ -31,7 +31,7 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
        * push those changes to your GitHub repository
        * deploy your updated app to Heroku
 
-# Step 1
+# Step 1 (~30 mins)
 
 ## GitHub
 
@@ -96,7 +96,7 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
     * [Git Immersion](http://gitimmersion.com/)
     * [Good Resources for Learning Git and GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
 
-# Step 2
+# Step 2 (~30 mins)
 
 ## Cloud9 + Ruby on Rails
 
@@ -160,7 +160,7 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
     * [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
     * [Ruby on Rails Tutorial](https://www.railstutorial.org/book)
 
-# Step 3
+# Step 3 (~30 mins)
 
 ## Heroku
 
