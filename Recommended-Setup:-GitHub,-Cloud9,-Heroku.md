@@ -127,6 +127,7 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
     $ bundle install
     $ rails server -b $IP -p $PORT
     ```
+Please note that you need to listen to `0.0.0.0 ($IP)` and `8080 ($PORT)`. Listening to this port will enable your app to be viewable at `http://<workspacename>-<username>.c9users.io`. 8080, 8081, and 8082 are the only available ports on a hosted Cloud9 workspace. Check [here](https://docs.c9.io/docs/run-an-application) for details.
 
 0. Navigate to `https://<workspacename>-<username>.c9users.io/` to check if it works.
 
