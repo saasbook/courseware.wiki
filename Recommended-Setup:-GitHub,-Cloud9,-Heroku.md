@@ -63,8 +63,8 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
 
 ## Test Cloud9 + GitHub
 
-0. Fork the [saasbook/hello-git](https://github.com/saasbook/hello-git) repository.
-    * Navigate to the [saasbook/hello-git](https://github.com/saasbook/hello-git) repository.
+0. Fork the [tongkiat/hello-git](https://github.com/tongkiat/hello-git) repository.
+    * Navigate to the [tongkiat/hello-git](https://github.com/tongkiat/hello-git) repository.
     * At the top right corner, click **Fork**.
 
 0. When that is done, clone **your** copy of the repo from the Cloud9 command line.  In your workspace
@@ -108,8 +108,8 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
 
 ## Test Cloud9 + Ruby on Rails
 
-0. Fork the [saasbook/hello-rails](https://github.com/saasbook/hello-rails) repository.
-   * Navigate to the [saasbook/hello-rails](https://github.com/saasbook/hello-rails) repository.
+0. Fork the [tongkiat/hello-rails](https://github.com/tongkiat/hello-rails) repository.
+   * Navigate to the [tongkiat/hello-rails](https://github.com/tongkiat/hello-rails) repository.
    * At the top right corner, click **Fork**.
 
 0. Once forked, clone **your** copy of the repo from the Cloud9 command line, in your workspace:
