@@ -30,3 +30,33 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
 0. commit those changes
        * push those changes to your GitHub repository
        * deploy your updated app to Heroku
+
+# Step 1
+## GitHub
+[Create](https://github.com/join) a [GitHub](https://github.com/) account if you don't already have one.  The free account is sufficient for doing the homework for the class.
+
+## Cloud9
+
+0. [Create](https://c9.io/signup) a [Cloud9](https://c9.io/) account, again, if you don't already have one.
+
+0. [Log in](https://c9.io/login) to your Cloud9 account.
+
+0. Click **Create a new workspace** and use the following options for your new workspace:
+    * Workspace name (e.g., `cs169x`) and Description (e.g., `Agile Development Using Ruby on Rails`)
+    * Hosted Workspace (not Remote SSH workspace)
+    * Private or Public (e.g., Private)
+    * Clone from Git or Mercurial: leave blank
+    * Choose a template: select Blank Workspace (do not select `Rails` or `Ruby on Rails tutorial` or anything like that)
+    * Then click **Create**.
+
+0. From now on, **use this same image for all assignments** (don't create a new workspace per assignment).
+
+0. Next, add your Cloud9 ssh public key to your GitHub account.
+    * Copy [your Cloud9 ssh public key](https://c9.io/account/ssh)
+    * Go to [your SSH keys settings](https://github.com/settings/keys)
+    * Click **New SSH key**
+        * Title (e.g., `Cloud9`)
+        * Key: (paste your Cloud9 ssh public key here!)
+        * Click **Add SSH key**
+
+## Test Cloud9 + GitHub
