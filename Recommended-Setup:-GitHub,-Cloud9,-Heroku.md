@@ -159,3 +159,81 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
     * [Rails for Zombies](http://railsforzombies.org/)
     * [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)
     * [Ruby on Rails Tutorial](https://www.railstutorial.org/book)
+
+# Step 3
+
+## Heroku
+
+0. [Create](https://signup.heroku.com/) your [Heroku](https://www.heroku.com/) account if you don't already have one.
+
+0. Install the `heroku cli` in your Cloud9 workspace.
+
+    ```
+    $ wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+    $ heroku
+    ```
+
+## Test Cloud9 + Heroku
+
+0. Create your Heroku app in your `hello-rails` app's root directory (`~/workspace/hello-rails`).
+
+    ```
+    $ cd ~/workspace/hello-rails
+    $ heroku apps:create       # or simply, heroku create
+    ```
+
+0. Once it's created, you can navigate to your Heroku app site (e.g., `https://floating-dragon-42.herokuapp.com/`).  You should see the default `Heroku | Welcome to your new app!` page as you have not pushed your app to Heroku yet.
+
+0. Push your hello-rails app to Heroku
+
+    ```
+    $ git push heroku master
+    ```
+
+0. Navigate to the same Heroku app site (e.g., `https://floating-dragon-42.herokuapp.com/`).  You should see your familiar `Hello, Rails!` welcome page.
+
+### Make a Change, Then Deploy
+
+0. Let's make one small change to your welcome page (i.e., `app/views/welcome/index.html.erb`) so that now it is as follows
+
+    ```
+    <h1>Hello, Rails!<h1>
+
+    <p>It's now <%= Time.now %></p>
+    ```
+
+0. You can check the change by, once again, firing up your rails server in your Cloud9 workspace.
+
+    ```
+    $ rails server -b $IP -p $PORT
+    ```
+    and visiting `https://<workspacename>-<username>.c9users.io/`.  You should now see the current time.
+
+0. If you're satisfied with your change and want to deploy your `hello-rails` app to Heroku, first commit all the changes you've made
+
+    ```
+    $ git add app/views/welcome/index.html.erb
+    $ git commit -m 'Display time on welcome page'
+    ```
+    then push your changes to Heroku
+
+    ```
+    $ git push heroku master
+    ```
+    Visit your heroku app site (e.g., `https://floating-dragon-42.herokuapp.com/`) to see the new welcome page.
+
+0. You may also wish to push those changes to your GitHub repository.
+
+    ```
+    $ git push
+    ```
+
+0. By the time you reach this step, you're all set.  :-)
+
+# What's Next?
+
+0. We've glossed over a lot of details here.  We hope that as you work through the course, some of the steps will gradually make more sense to you.
+
+0. Is this the **only** way?  No, no, no.  There are many other ways, each with its own idiosyncrasies and pitfalls.  It's hard for us to support and troubleshoot all possibilities.  This guide is meant to help get your system up and running so that you can focus on the main learning tasks in the course.
+
+0. So, what are you waiting for?  Let's get cracking!
