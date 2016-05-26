@@ -32,7 +32,9 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
        * deploy your updated app to Heroku
 
 # Step 1
+
 ## GitHub
+
 [Create](https://github.com/join) a [GitHub](https://github.com/) account if you don't already have one.  The free account is sufficient for doing the homework for the class.
 
 ## Cloud9
@@ -60,3 +62,36 @@ Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
         * Click **Add SSH key**
 
 ## Test Cloud9 + GitHub
+
+0. Fork the [saasbook/hello-git](https://github.com/saasbook/hello-git) repository.
+    * Navigate to the [saasbook/hello-git](https://github.com/saasbook/hello-git) repository.
+    * At the top right corner, click **Fork**.
+
+0. When that is done, clone **your** copy of the repo from the Cloud9 command line.  In your workspace
+    ```
+    $ git clone git@github.com:yourusername/hello-git.git
+    ```
+    You'll find the files in the directory `hello-git`.
+
+0. Edit the `hello-git/README.md` so that instead of `Hello, World!`, it now reads `Hello, Git!`
+
+0. Once you're satisfied with the change,
+    ```
+    $ cd hello-git
+    $ git add README.md
+    $ git commit -m 'Update REAME.md'
+    $ git push
+    ```
+
+0. Now, you should see your changes at `https://github.com/yourusername/hello-git`.
+
+0. There are a lot more things you can do using [git](https://git-scm.com/).  If you're not already a git ninja, and would like to become one, you can try some of the following guides
+
+    * [Try Git: Git Tutorial](https://try.github.io/)
+    * [Learn Git](https://www.codecademy.com/learn/learn-git)
+    * [Learn Version Control with Git for Free](https://www.git-tower.com/learn/)
+    * [Getting Git Right](https://www.atlassian.com/git/)
+    * [How to Use Version Control in Git & GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
+    * [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+    * [Git Immersion](http://gitimmersion.com/)
+    * [Good Resources for Learning Git and GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
