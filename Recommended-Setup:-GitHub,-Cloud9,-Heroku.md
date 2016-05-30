@@ -1,6 +1,6 @@
 # The Game Plan
 
-This is roughly how we proceed from here.
+[First, we set up Cloud9 account and integrate with Github.](#step-1-30-mins)
 
 0. set up a [GitHub](https://github.com/) account
 0. set up a [Cloud9](https://c9.io/) account
@@ -8,18 +8,18 @@ This is roughly how we proceed from here.
 0. clone your GitHub repository to your Cloud9 workspace
 0. make changes, commit those changes, and push those changes to your GitHub repository
 
-Next, we set up the environment for the [Ruby on Rails](https://rubyonrails.org/) assignment for the class.
+[Next, we set up the environment for the Ruby on Rails assignment for the class.](#step-2-30-mins)
 
-0. set up rails on Cloud9 (this is done only once)
+0. set up [rails](https://rubyonrails.org/) on Cloud9 (this is done only once)
 0. fork a repository on GitHub
 0. clone your GitHub repository to your Cloud9 workspace
 0. check if your Rails application works
 0. make some changes and test if your Rails application is working as intended
 0. when you're satisfied, commit those changes and push those changes to your GitHub repository
 
-Finally, we deploy our Rails app to [Heroku](https://www.heroku.com/).
+[Finally, we deploy our Rails app to Heroku.](#step-3-30-mins)
 
-0. set up a Heroku account
+0. set up a [Heroku](https://www.heroku.com/) account
 0. install the Heroku CLI
 0. log in to your Heroku account from Cloud9
 0. create a Heroku app
