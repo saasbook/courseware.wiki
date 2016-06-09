@@ -24,8 +24,8 @@ The free account is sufficient for doing course homeworks and developing small p
 
 0. to check that you can install the correct version of Rails you can run: 
 
-```
-$ gem install rails -v 4.2.6
-```
+   ```
+   $ gem install rails -v 4.2.6
+   ```
 
 Now you're all set up with Cloud9 you can leave your workspace alone until you need to work on an assignment. 
