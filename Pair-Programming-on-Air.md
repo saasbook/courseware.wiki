@@ -61,3 +61,7 @@ We strongly recommend using the latest version of Chrome for hangouts.
 * Can I observe other sessions?
 
   Everyone is welcome to join and observe any session - even if you only watch - also there is generally nothing wrong with having multiple navigators - as long as there are at least two people who are swapping in and out of the driver role - but please ensure that you driving in the session that you submit as your assignment.
+
+## Tips
+
+## Warnings
