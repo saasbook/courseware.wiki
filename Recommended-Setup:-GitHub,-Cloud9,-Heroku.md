@@ -4,8 +4,8 @@
 
 0. set up a [GitHub](https://github.com/) account
 0. set up a [Cloud9](https://c9.io/) account
-0. fork a repository on GitHub
-0. clone your GitHub repository to your Cloud9 workspace
+0. [fork](https://help.github.com/articles/fork-a-repo/) a repository on GitHub
+0. [clone](https://help.github.com/articles/cloning-a-repository/) your GitHub repository to your Cloud9 workspace
 0. make changes, commit those changes, and push those changes to your GitHub repository
 
 [Next, we set up the environment for the Ruby on Rails assignment for the class.](#step-2-30-mins)
