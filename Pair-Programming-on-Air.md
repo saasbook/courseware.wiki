@@ -1,3 +1,5 @@
+This is a draft page for the content in the [ADuRoR MOOC](https://courses.edx.org/courses/course-v1:BerkeleyX+CS169.1x+3T2015SP/77935ad32a3943d6b7a177065233358d/)
+
 We strongly encourage Pair Programming on homework assignments (not quizzes), since it's an extremely effective way to learn and lots of fun! Remember that showing complete solutions to others who are just starting the homework prevents learning and is against the [edX honor code](https://www.edx.org/terms).
 
 To take part in a pair programming session, first join the [Agile Ventures Pairing Community](http://www.agileventures.org/) and then browse the [pairing events](http://www.agileventures.org/events), noting any that are at an appropriate time for you, and on a topic you want to pair on.
