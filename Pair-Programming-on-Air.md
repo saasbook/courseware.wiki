@@ -65,7 +65,7 @@ We strongly recommend using the latest version of Chrome for hangouts.
 ## Tips
 
 * use the cloud9 chat because some are using the google chat and it is not being recorded
-* increase the cloud9 font size
+* increase the cloud9 font size so your pair partners and peer reviewers can see your code
 * swap driver navigator roles as often as possible, ideally at least once every 15 minutes
 * have the initiator of the hangout to lock onto the driver's screen so that gets recorded
 
