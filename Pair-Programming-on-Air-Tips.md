@@ -4,7 +4,6 @@ Screenshare by itself is reasonably effective for study groups, although for rea
 
 There are many ways to [pair program online](http://agileventures.org/remote-pair-programming) but Google Hangouts is a good option to get started as long as you have a reasonably fast computer and a reasonably stable internet connection.  Even if you'd like to use a different remote pairing technology it's still worth creating or joining an event in the Agile Ventures Community since you can always switch to (or use in combination with) [Skype Screen Share](http://www.skype.com/), [Screen](http://www.gnu.org/software/screen/), [Tmate](http://tmate.io/), [Floobits](https://floobits.com/), [MadEye](https://madeye.io/), [ScreenHero](http://screenhero.com/) or other alternative once you've established the time and date that you can pair at.
 
-We strongly recommend using the latest version of Chrome for hangouts.
 
 ## Frequently Asked Questions:
 
@@ -24,6 +23,10 @@ We strongly recommend using the latest version of Chrome for hangouts.
 
   Everyone is welcome to join and observe any session - even if you only watch - also there is generally nothing wrong with having multiple navigators - as long as there are at least two people who are swapping in and out of the driver role - but please ensure that you driving in the session that you submit as your assignment.
 
+* What if my pair-programming video records poorly?
+
+  If the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or so - therefore you should be making several videos per week and the quality should improve over time if you watch them afterward noting any flaws
+
 ## Tips
 
 * use the cloud9 chat instead of the google chat so that it is visible in the recording
@@ -32,4 +35,4 @@ We strongly recommend using the latest version of Chrome for hangouts.
 * have the initiator of the hangout to lock onto the driver's screen so that gets recorded
 
 ## Warnings
-* you get only one chance to submit a video URL so be sure to review the videos that you make to ensure that they meet the grading criteria before submitting them as your assignment - if the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or so - therefore you should be making several videos per week and the quality should improve over time if you watch them afterward noting any flaws
+* you get only one chance to submit a video URL so be sure to review the videos that you make to ensure that they meet the grading criteria before submitting them as your assignment
