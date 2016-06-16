@@ -25,15 +25,15 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
 
 * What if my pair-programming video records poorly?
 
-  If the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or so - therefore you should be making several videos per week and the quality should improve over time if you watch them afterward noting any flaws
+  If the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or two (although if both partners are happy you can go on for several hours) - but it's likely that you will make several videos in order to complete each assignment, and as you learn the ropes the the quality will improve with practice, particularly if you watch them afterward and reflect on any flaws in your video.
 
 ## Tips
 
-* use the cloud9 chat instead of the google chat so that it is visible in the recording
-* increase the cloud9 font size so your pair partners and peer reviewers can see your code
-* have the initiator of the hangout to lock onto the driver's screen so that gets recorded
-* have the initiator of the hangout to lock onto the new driver's screen when roles change
-* swap driver navigator roles as often as possible, ideally at least once every 15 minutes - note that in a real-world situation you would not be changing roles so regularly nor as often - this recommendation is so that your peer reviewer will not need to watch your entire video in order to determine if the rubric has been satisfied
+* Use the cloud9 chat instead of the google chat so that it is visible in the recording
+* Increase the cloud9 font size so your pair partners and peer reviewers can see your code
+* Have the initiator of the hangout lock onto the driver's screen so that gets recorded
+* Have the initiator of the hangout lock onto the new driver's screen when roles change
+* Swap driver navigator roles as often as possible, ideally at least once every 15 minutes - note that in a real-world situation you might be changes roles much more frequently, or much less frequently depending on the circumstances. This recommendation is to ensure that you are spending approximately equal time in both roles in your pairing session and that you are effectively taking turns, which is a critical part of the pair programming skill.  At this stage changing roles at least every 15 minutes is good for your learning and ensuring you are both focused on the same task.
 
 
 ## Warnings
