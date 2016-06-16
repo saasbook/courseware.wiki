@@ -38,3 +38,4 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
 
 ## Warnings
 * you get only one chance to submit a video URL so be sure to review the videos that you make to ensure that they meet the grading criteria before submitting them as your assignment
+* when giving peer review please do not penalize anyone based on the amount of time spent in between role changes - the 15 minute recommendation is not to be taken as a hard requirement but is merely a guideline to make the transitions easier to spot for the reviewer
