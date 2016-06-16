@@ -31,8 +31,10 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
 
 * use the cloud9 chat instead of the google chat so that it is visible in the recording
 * increase the cloud9 font size so your pair partners and peer reviewers can see your code
-* swap driver navigator roles as often as possible, ideally at least once every 15 minutes
 * have the initiator of the hangout to lock onto the driver's screen so that gets recorded
+* have the initiator of the hangout to lock onto the new driver's screen when roles change
+* swap driver navigator roles as often as possible, ideally at least once every 15 minutes - note that in a real-world situation you would not be changing roles so regularly nor as often - this recommendation is so that your peer reviewer will not need to watch your entire video in order to determine if the rubric has been satisfied
+
 
 ## Warnings
 * you get only one chance to submit a video URL so be sure to review the videos that you make to ensure that they meet the grading criteria before submitting them as your assignment
