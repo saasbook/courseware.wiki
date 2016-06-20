@@ -27,6 +27,12 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
 
   If the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or two (although if both partners are happy you can go on for several hours) - but it's likely that you will make several videos in order to complete each assignment, and as you learn the ropes the the quality will improve with practice, particularly if you watch them afterward and reflect on any flaws in your video.
 
+* Must we communicate in English?
+  No, you can use whichever language you prefer.
+
+* Can we use text chat to communicate instead of voice?
+  For the purpose of this MOOC, yes; but it is not very efficient. One should not expect to work that way in a real-world situation.
+
 ## Tips
 
 * Use the cloud9 chat instead of the google chat so that it is visible in the recording
@@ -39,3 +45,4 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
 ## Warnings
 * you get only one chance to submit a video URL so be sure to review the videos that you make to ensure that they meet the grading criteria before submitting them as your assignment
 * when giving peer review please do not penalize anyone based on the amount of time spent in between role changes - the 15 minute recommendation is not to be taken as a hard requirement but is merely a guideline to make the transitions easier to spot for the reviewer
+* when giving peer review please do not penalize anyone based on the language they are speaking or if they are communicating with only chat - it should be possible to determine if adequate communication is happening without understanding the language
