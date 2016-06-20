@@ -28,17 +28,18 @@ There are many ways to [pair program online](http://agileventures.org/remote-pai
   If the video records poorly that is not a problem - these homeworks should take several hours per week to complete - we do not expect that any single pairing session will last more than an hour or two (although if both partners are happy you can go on for several hours) - but it's likely that you will make several videos in order to complete each assignment, and as you learn the ropes the the quality will improve with practice, particularly if you watch them afterward and reflect on any flaws in your video.
 
 * Must we communicate in English?
+
   No, you can use whichever language you prefer.
 
 * Can we use text chat to communicate instead of voice?
+
   For the purpose of this MOOC, yes; but it is not very efficient. One should not expect to work that way in a real-world situation.
 
 ## Tips
 
 * Use the cloud9 chat instead of the google chat so that it is visible in the recording
-* Increase the cloud9 font size so your pair partners and peer reviewers can see your code
-* Have the initiator of the hangout lock onto the driver's screen so that gets recorded
-* Have the initiator of the hangout lock onto the new driver's screen when roles change
+* Increase the cloud9 font size greatly so your reviewers can read your code on any size screen
+* Have the initiator of the hangout lock onto the driver's screen so that gets recorded and remember to lock onto the new driver's screen when roles change
 * Swap driver navigator roles as often as possible, ideally at least once every 15 minutes - note that in a real-world situation you might be changes roles much more frequently, or much less frequently depending on the circumstances. This recommendation is to ensure that you are spending approximately equal time in both roles in your pairing session and that you are effectively taking turns, which is a critical part of the pair programming skill.  At this stage changing roles at least every 15 minutes is good for your learning and ensuring you are both focused on the same task.
 
 
