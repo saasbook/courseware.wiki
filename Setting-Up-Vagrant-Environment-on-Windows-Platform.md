@@ -172,7 +172,7 @@ D:\Vagrant\Projects\VM_169.x<br />
 </tr>
 </table>
 
-<p>We can add our custom settings at any line after line 7 which end by “do |config|”.</p>
+<p>We can add our custom settings at any line after line 8 which end by “do |config|”.</p>
 
 <p>We need to add custom settings for shared folders functionality, we need to share the virtual machine’s home folder to appear as “vagrant” folder in the virtual machine, to enable that we should to add just the following line with empty lines before and after then save and close.</p>
 
