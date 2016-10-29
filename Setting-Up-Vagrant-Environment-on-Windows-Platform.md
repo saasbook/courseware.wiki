@@ -154,7 +154,7 @@ Vagrantfile<br />
 <tr>
 <td>
 D:\Vagrant\Projects\VM_169.x<br />
-&#955; <b>bitsadmin.exe /transfer &quot;Job&quot;https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh D:\Vagrant\Projects\VM_169.x\configure-image-0.10.3.sh</b><br />
+&#955; <b>bitsadmin.exe /transfer &quot;Job&quot; https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh D:\Vagrant\Projects\VM_169.x\configure-image-0.10.3.sh</b><br />
 </td>
 </tr>
 </table>
