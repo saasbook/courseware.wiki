@@ -1,6 +1,7 @@
 Goal: Introduce students to using the Ruby on Rails framework and with Heroku deployment.
 
-[Student-facing repo](https://github.com/saasbook/hw-rails-intro) | [CI and solutions](https://github.com/saasbook/hw-rails-intro-ci)
+* [Student-facing repo](https://github.com/saasbook/hw-rails-intro)
+* [CI and solutions repo](https://github.com/saasbook/hw-rails-intro-ci)
 
 ## Description
 
