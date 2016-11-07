@@ -1,5 +1,7 @@
 Goal: Introduce students to using the Ruby on Rails framework and with Heroku deployment.
 
+[Student-facing repo](https://github.com/saasbook/hw-rails-intro) | [CI and solutions](https://github.com/saasbook/hw-rails-intro-ci)
+
 ## Description
 
 This homework consists of 3 parts to familiarize students with Ruby on Rails, RottenPotatoes, and deploying applications to the Heroku platform.
