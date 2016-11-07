@@ -1,5 +1,3 @@
-# Intro to BDD & Cucumber
-
 Goal: Introduce students to using Cucumber for BDD.
 
 Student-facing instructions are in [this repo.](https://github.com/saasbook/hw-bdd-cucumber)
