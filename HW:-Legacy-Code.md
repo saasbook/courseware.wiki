@@ -1,5 +1,8 @@
 Goal: Introduce students to making changes to legacy code.
 
+* [Student-facing repo](https://github.com/saasbook/hw-refactoring-legacy-code-bug-fix)
+* [CI and solutions](https:////github.com/saasbook/hw-refactoring-legacy-code-bug-fix-ci)
+
 ## Description
 
 Students will fix a bug in the Typo blogging system, which is a popular Ruby on Rails blogging platform. Typo contains a non-trivial amount of code and will teach students to learn to work on large code bases that they did not write.
