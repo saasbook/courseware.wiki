@@ -8,7 +8,9 @@ We have a set of homework assignments that use our [cloud-based autograder](/saa
 
 As of August 2015, these have been updated to work with Ruby ~>2.2, Rails ~>4.2, and RSpec ~>3.3.
 
-Each homework has its own Wiki page with more detailed instructions and tips from other instructors.  Here's a quick summary of the assignments, presented in the order in which we usually use them at Berkeley:
+Each homework has its own Wiki page with more detailed instructions and tips from other instructors.  Here's a quick summary of the assignments, presented in the order in which we usually use them at Berkeley.
+
+Note that each homework has *two* associated repos.  Repo `hw-`_foo_ is public, and contains student-facing materials such as instructions, scaffolding, and starter code. Repo `hw-`_foo_`-ci` is private to instructors, and contains the reference solution and other instructor materials.  The `-ci` repo is also used with Travis CI to ensure that whenever changes are made to the homework or reference solution, it still passes the autograder correctly.
 
 1. [Ruby Intro](/saasbook/hw-ruby-intro): gentle intro to Ruby idioms, including running instructor-provided unit tests to check your answers. [More](/saasbook/courseware/wiki/HW:-Ruby-Intro)
 0. [Oracle of Bacon](/saasbook/hw-oracle-of-bacon): students build a simple command-line app that uses external services in a SOA, including parsing XML responses.  In this case the external service is the Oracle of Bacon, which computes the number of degrees of separation between actor Kevin Bacon and virtually any other actor.  Also provides more practice with RSpec. [More](/saasbook/courseware/wiki/HW:-Oracle-of-Bacon)
