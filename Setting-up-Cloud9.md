@@ -17,7 +17,7 @@ The free account is sufficient for doing course homeworks and developing small p
 0. When your workspace appears, in the command shell window (lower pane of screen), run the following command (copy and paste to avoid typos - note; the command will take about 5 minutes to install all the necessary software on your C9 image.):
 
     ```
-    curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.3.0 --default
+    curl -fsSL c9setup.saasbook.info | bash --login && rvm use 2.4.0 --default
 
     ```
 
@@ -33,7 +33,7 @@ The free account is sufficient for doing course homeworks and developing small p
 0. to check that you can install the correct version of Rails you can run: 
 
    ```
-   $ gem install rails -v 4.2.6
+   $ gem install rails -v 4.2.10
    ```
 
 Now you're all set up with Cloud9 you can leave your workspace alone until you need to work on an assignment. 
