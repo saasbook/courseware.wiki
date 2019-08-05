@@ -6,9 +6,12 @@ Our **recommended setup** is to [use Cloud9](/saasbook/courseware/wiki/Setting-u
 
 Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.
 
-# Short-answer questions suitable for quizzes or exams
+# Questions suitable for quizzes or exams
 
-A bunch of these can be found in the [Question Bank](https://questionbank.saasbook.info).  [Sign up for access](/saasbook/courseware/wiki/Instructor-Signup)
+ [Sign up for access](/saasbook/courseware/wiki/Instructor-Signup) to the following:
+
+* Short-answer (multiple-choice, fill in blanks, etc.) can be found in the [Question Bank](https://questionbank.saasbook.info). 
+* Open ended questions suitable for manual grading, along with solutions, can be found in [this repo](/saasbook/open-response-exam-questions).
 
 # Realistic coding questions on midterm exams
 
