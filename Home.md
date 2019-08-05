@@ -1,4 +1,6 @@
-# Looking for instructions on setting up the course environment?
+# Course Environment Setup for Students
+
+**NOTE:** Effective Spring 2020, we expect to move the coding/IDE parts of the course to [Codio](https://codio.com), to which student access will include autograding and an in-site copy of the [ESaaS textbook](http://www.saasbook.info).
 
 Our **recommended setup** is to [use Cloud9](/saasbook/courseware/wiki/Setting-up-Cloud9), or if that's not practical, to start from a clean Ubuntu image such as you might get from Amazon EC2.  **Cloud9 and "clean Ubuntu" setups have been field-tested with these materials.** The other setup approaches contributed by other users may or may not work for you.  Each setup approach has its own wiki page with instructions.
 
