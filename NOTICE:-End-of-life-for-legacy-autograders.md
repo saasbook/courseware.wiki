@@ -1,4 +1,4 @@
-On January 1, 2020, we plan to end-of-life the legacy ESaaS autograders.  (You can read the rationale below.)
+On January 1, 2020, we plan to end-of-life the legacy ESaaS autograders (i.e. those based on [rag](https://github.com/saasbook/rag)).  (You can read the rationale below.)
 
 We will continue to use the assignments and they will still be autograded, but we are moving all of our autograding to [Gradescope](https://gradescope.com).
 
