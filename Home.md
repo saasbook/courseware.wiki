@@ -4,9 +4,9 @@
 
 Our **recommended setup** is to [use Cloud9](/saasbook/courseware/wiki/Setting-up-Cloud9), or if that's not practical, to start from a clean Ubuntu image such as you might get from Amazon EC2.  **Cloud9 and "clean Ubuntu" setups have been field-tested with these materials.** The other setup approaches contributed by other users may or may not work for you.  Each setup approach has its own wiki page with instructions.
 
-# Programming Assignments
+# CHIPS (Autograded Programming Assignments)
 
-Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.
+Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.  Most are autogradable using [Gradescope](https://gradescope.com) and instructors can get access (see below) to the necessary Gradescope files to autograde each assignment.
 
 # Questions suitable for quizzes or exams
 
