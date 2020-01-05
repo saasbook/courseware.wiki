@@ -27,9 +27,11 @@ Note that each homework has *two* associated repos.  Repo `hw-`_foo_ is public, 
 
 # Work in progress - Help Wanted
 
-We are in the process of developing the following additional assignments but need help with them:
+We are in the process of developing the following additional assignments but need help with them, in approximate order of priority:
 
-1. [Responsive HTML front end](/saasbook/hw-responsive-html-frontend): Use Bootstrap to create a simple site that behaves sensibly on large, medium, and mobile-size screens, exercising basic HTML elements such as headers, forms, navigation controls, etc.
-0. [Consume a simple API](/saasbook/hw-consume-api): read the documentation for, and write some simple Ruby code that consumes, a simple RESTful API.
-0. [RottenPotatoes on React](/saasbook/hw-rottenpotatoes-react): illustrating basic use of React and its integration with Rails by rewriting the RottenPotatoes app (as used in, e.g., the [Rails Intro assignment](/saasbook/hw-rails-intro)) as a React front-end app
 0. We'd like to create a better RSpec TDD homework, possibly using something like Parsons problems to scaffold the learning of important TDD concepts (example groups, doubles, test setup and teardown, etc).
+0. We'd like an assignment that requires creating a "mini domain language" using Cucumber and writing the correct step definitions to support it.  Preferably around RottenPotatoes since the app already exists.
+0. RottenPotatoes JavaScript: illustrate the use of either some basic jQuery enhancements to RottenPotatoes, or a framework like Vue to redo the front end.  I prefer something like Vue over React and friends because Vue can be integrated incrementally and seems to play nice with "raw" jQuery based enhancements.
+0. [Responsive HTML front end](/saasbook/hw-responsive-html-frontend): Use Bootstrap to create a simple site that behaves sensibly on large, medium, and mobile-size screens, exercising basic HTML elements such as headers, forms, navigation controls, etc.
+0. [Consume a simple API](/saasbook/hw-consume-api): read the documentation for, and write some simple Ruby code that consumes, a simple RESTful API.
+
