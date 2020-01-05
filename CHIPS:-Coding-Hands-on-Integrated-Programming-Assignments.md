@@ -29,7 +29,7 @@ Note that each homework has *two* associated repos.  Repo `hw-`_foo_ is public, 
 
 We are in the process of developing the following additional assignments but need help with them, in approximate order of priority:
 
-0. We'd like to create a better RSpec TDD homework, possibly using something like Parsons problems to scaffold the learning of important TDD concepts (example groups, doubles, test setup and teardown, etc).
+1. We'd like to create a better RSpec TDD homework, possibly using something like Parsons problems to scaffold the learning of important TDD concepts (example groups, doubles, test setup and teardown, etc).
 0. We'd like an assignment that requires creating a "mini domain language" using Cucumber and writing the correct step definitions to support it.  Preferably around RottenPotatoes since the app already exists.
 0. RottenPotatoes JavaScript: illustrate the use of either some basic jQuery enhancements to RottenPotatoes, or a framework like Vue to redo the front end.  I prefer something like Vue over React and friends because Vue can be integrated incrementally and seems to play nice with "raw" jQuery based enhancements.
 0. [Responsive HTML front end](/saasbook/hw-responsive-html-frontend): Use Bootstrap to create a simple site that behaves sensibly on large, medium, and mobile-size screens, exercising basic HTML elements such as headers, forms, navigation controls, etc.
