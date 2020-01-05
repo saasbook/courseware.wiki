@@ -8,7 +8,8 @@ Cloud9 is now defunct, so the other alternative is to use Homebrew for MacOS or 
 
 ## Textbook: Engineering Software as a Service
 
-Prof. Dave Patterson and Prof. Armando Fox of UC Berkeley wrote this book specifically to scaffold this course.
+Prof. Dave Patterson and Prof. Armando Fox of UC Berkeley wrote this book specifically to scaffold this course.  
+While using it is not required, it is a free download and fairly tightly integrated with the assignments and activities in these repos.
 
 The [First Edition](https://saasbook.info) is available in hardcopy (English, Spanish, Brazilian Portuguese, Chinese, Greek) or Kindle format (English, Spanish, Brazilian Portuguese).  Here's a quick summary of the [Table of Contents](http://www.saasbook.info/about/table-of-contents).
 
