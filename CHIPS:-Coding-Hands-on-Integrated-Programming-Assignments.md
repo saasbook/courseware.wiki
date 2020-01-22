@@ -1,4 +1,4 @@
-As of December 2019, most of our autogradable assignments have moved to using [Gradescope](https://gradescope.com).  If you want to keep using the legacy [rag](/saasbook/rag) autograder, the old code has been moved to a branch called `legacy` in each solutions repo and tagged with `0.1`.  The edX course is being migrated to use Gradescope.
+As of December 2019, most of our autogradable assignments have moved to using [Gradescope](https://gradescope.com).  If you want to keep using the legacy [rag](/saasbook/rag) autograder, the old code has been moved to a branch called `legacy` in each solutions repo and tagged with `0.1`.  The edX course is gradually being migrated to use Gradescope.
 
 As of December 2019, these have been updated to work with Ruby ~>2.4, Rails ~>4.2, and RSpec ~>3.3.
 
@@ -24,6 +24,22 @@ Note that each homework has *two* associated repos.  Repo `hw-`_foo_ is public, 
 0. **(R)** [Legacy Code - new feature](/saasbook/hw-refactoring-legacy-code-new-feature): students enhance a 30,000 line Rails legacy app (the blog engine Typo) with a new feature.  This assignment probably most resembles what most students will be asked to do on their first industry software engineering job. 
 0. **(N)** [Design Review](/saasbook/hw-design-review): This is not a programming assignment but rather a 3-part scaffolded process for doing design reviews and technical presentations.  (Each part can be used more or less independently.)  It is intended to be used in conjunction with student teams doing their own open-ended projects, so no code is provided.  In part 1 (Design Review), teams are paired up and each team evaluates the other's design and gives feedback on possible improvements.  In part 2 (Presentation), teams give technical presentations about the design review; these are peer-evaluated (or instructor-evaluated) according to a provided rubric.  In part 3 (Handoff), teams modify their repos as needed to ensure the project is easy for another team to pick up and continue working on.
 0. **(Needs CI/solutions repo)**  [SaaS Performance](/saasbook/hw-indices-performance): improve the performance of RottenPotatoes by adding database indices to speed up key queries. 
+
+
+# How to Set Up Autograders Using Gradescope
+
+1. Sign up with [Gradescope](https://gradescope.com/) -- you can get a generous free trial to use and decide afterward if you want to continue.
+1. Make sure [Armando Fox](mailto:fox@berkeley.edu) has your GitHub username to give you read access to the `hw-*-ci` repos described above.
+
+For each autogradable assignment, do the following: (in the future we will have a template with all the assignments that you can just clone)
+
+1. Create an assignment in Gradescope with appropriate due dates, etc.
+
+1. Edit the assignment and click "Configure autograder".
+
+1. From the appropriate `hw-*-ci` repo, grab the `.zip` file and upload it to Gradescope
+
+That's it.  If you want to _modify_ the autograder, you can fork the GitHub repo, modify the tests, and re-create the zipfile, but you're on your own if you do that.
 
 # Work in progress - Help Wanted
 
