@@ -22,7 +22,7 @@ Resources marked with "*" below can only be accessed by [registered instructors.
 
 ## CHIPS (Autograded Programming Assignments)
 
-Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.  Most are autogradable using [Gradescope](https://gradescope.com) and instructors can get access (see below) to the necessary Gradescope files to autograde each assignment.
+Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley, along with instructions for setting up autograding using Gradescope.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.  
 
 ## * Questions suitable for quizzes or exams
 
