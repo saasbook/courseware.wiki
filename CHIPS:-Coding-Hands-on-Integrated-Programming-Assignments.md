@@ -30,8 +30,17 @@ Note that each homework has *two* associated repos.  Repo `hw-`_foo_ is public, 
 
 1. Sign up with [Gradescope](https://gradescope.com/) -- you can get a generous free trial to use and decide afterward if you want to continue.
 1. Make sure [Armando Fox](mailto:fox@berkeley.edu) has your GitHub username to give you read access to the `hw-*-ci` repos described above.
+1. We have created a Gradescope template course, from which you can duplicate assignment templates (with autograders already set up) to your own course. If you'd like access, please email [Armando Fox](mailto:fox@berkeley.edu).
 
-For each autogradable assignment, do the following: (in the future we will have a template with all the assignments that you can just clone)
+**If you have access to the Gradescope template course:**
+
+1. Follow the instructions to [duplicate an assignment from another course](https://www.gradescope.com/help#help-center-item-duplicating-assignment) on Gradescope's website. 
+
+*Please do not modify any assignments from the template course, it is used by many instructors and is intended to serve as a master copy. If you'd like to change any part of the assignment (name, due date, etc.), please do it* **after** *you duplicate it to your own course.*
+
+**If you do not have access to the Gradescope template course:**
+
+For each autogradable assignment, do the following:
 
 1. Create an assignment in Gradescope with appropriate due dates, etc.
 
@@ -50,4 +59,3 @@ We are in the process of developing the following additional assignments but nee
 0. RottenPotatoes JavaScript: illustrate the use of either some basic jQuery enhancements to RottenPotatoes, or a framework like Vue to redo the front end.  I prefer something like Vue over React and friends because Vue can be integrated incrementally and seems to play nice with "raw" jQuery based enhancements.
 0. [Responsive HTML front end](/saasbook/hw-responsive-html-frontend): Use Bootstrap to create a simple site that behaves sensibly on large, medium, and mobile-size screens, exercising basic HTML elements such as headers, forms, navigation controls, etc.
 0. [Consume a simple API](/saasbook/hw-consume-api): read the documentation for, and write some simple Ruby code that consumes, a simple RESTful API.
-
