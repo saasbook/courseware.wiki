@@ -4,7 +4,9 @@ Resources marked with "*" below can only be accessed by [registered instructors.
 
 ## CHIPS (Autograded Programming Assignments)
 
-**NOTE:**  The easiest way to use our CHIPS (programming assignments) is to [use the Codio version of our course]( https://www.codio.com/resources/esaas-projects), which integrates our [textbook](http://www.saasbook.info), an IDE, preconfigured programming assignments, and autograding all in one.  The below instructions are provided if you want to do it yourself without Codio, but we can't provide tech support for that.  
+**NOTE:**  The easiest way to use our CHIPS (programming assignments) is to [use the Codio version of our course]( https://www.codio.com/resources/esaas-projects), which integrates our [textbook](http://www.saasbook.info), an IDE, preconfigured programming assignments, and autograding all in one.  
+
+If you want to do it yourself, we recommend using [rvm](https://rvm.io) to install Ruby and Rails and install other tools as you go.  Instructors will also need to [get access to the reference solutions and/or setup autograding](/saasbook/courseware/wiki/Instructor-Signup).  Sorry but we can't provide tech support.  
 
 Here is the [current set of CHIPS](/saasbook/courseware/wiki/CHIPS:-Coding-Hands-on-Integrated-Programming-Assignments) (Coding/Hands-on Integrated Programming Assignments) we use at Berkeley, along with instructions for setting up autograding using Gradescope.  Not all of them are used every semester, and we're looking for help improving them and creating new ones.  The homework repos are public.  The solution repos (containing reference solutions as well as autograder configuration files 
 
